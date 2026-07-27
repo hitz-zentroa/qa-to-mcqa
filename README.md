@@ -75,7 +75,7 @@ The generation, expansion, and ranking stages use `meta-llama/Llama-3.3-70B-Inst
 
 This utility was used as part of the experiments in:
 
-Scaling Biomedical RAG Systems: <URL>
+Biomedical RAG Scaling: [biomedical-rag-scaling](https://github.com/Yungel1/biomedical-rag-scaling.git).
 
 ## Notes
 
