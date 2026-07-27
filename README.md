@@ -1,4 +1,4 @@
-# QA2MCQA
+# QA to MCQA
 
 Small utility pipeline for converting open-ended QA examples into four-option multiple-choice QA examples.
 
