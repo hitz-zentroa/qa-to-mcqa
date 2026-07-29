@@ -90,3 +90,7 @@ Datasets derived from external sources remain subject to the licenses and terms 
 The source code and original documentation in this repository are released under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 This license does not apply to external datasets, model weights, or other third-party resources. Datasets converted with this pipeline, including generated distractors and derived MCQA files, remain subject to the licenses, terms of use, and attribution requirements of their original source datasets.
+
+## Citation
+
+The citation for the associated research article will be added once it becomes available.
