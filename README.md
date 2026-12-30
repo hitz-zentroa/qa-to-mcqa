@@ -93,4 +93,19 @@ This license does not apply to external datasets, model weights, or other third-
 
 ## Citation
 
-The citation for the associated research article will be added once it becomes available.
+If you use this code or data in your research, please cite our article:
+
+> Adrián Sánchez-Freire, Gonzalo Pérez-Gómez, Aitziber Atutxa, and Ander Barrena. "Large-scale biomedical RAG: Corpus scaling, document representation, and efficiency trade-offs." *Knowledge-Based Systems*, 358:117518, 2027. https://doi.org/10.1016/j.knosys.2026.117518
+
+```bibtex
+@article{SANCHEZFREIRE2027117518,
+  title = {Large-scale biomedical RAG: Corpus scaling, document representation, and efficiency trade-offs},
+  journal = {Knowledge-Based Systems},
+  volume = {358},
+  pages = {117518},
+  year = {2027},
+  issn = {0950-7051},
+  doi = {https://doi.org/10.1016/j.knosys.2026.117518},
+  url = {https://www.sciencedirect.com/science/article/pii/S0950705126022446}
+}
+```
